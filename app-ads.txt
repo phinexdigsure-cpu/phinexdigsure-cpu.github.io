@@ -8,60 +8,7 @@ google.com, pub-3398025784818876, DIRECT, f08c47fec0942fa0
 google.com, pub-3398025784818876, DIRECT, f08c47fec0942fa0
 google.com, pub-3398025784818876, DIRECT, f08c47fec0942fa0
 
-bigo.sg,ztdvzxyoz8,DIRECT
-bigo.sg, q9hk29ki8d, RESELLER
-programmaticx.ai, 100682, DIRECT, b42d42eb28400efa
-targetbetter.com, 6481, DIRECT
-themediagrid.com, VM75KS, DIRECT, 35d5010d7789b49d
-admanmedia.com, 2269, DIRECT
-yabbi.me, 675d9254-4032-47ed-9074-b6ef4dbab522, DIRECT
-madex.world, 544b4c02-bccb-47eb-a8c2-0a6be081778b, DIRECT
-thebrave.io, 1234764, DIRECT, c25b2154543746ac
-oko.uk, a4eb11dd-9bc5-4d77-9877-71f69dcfc08f, DIRECT, b3511ffcafb23a32
-admatic.de, ade-pub-4967241771, DIRECT, uufps1dh5stc6euk
-google.com, pub-3990748024667386, DIRECT, f08c47fec0942fa0
-themediagrid.com, NC7LXT, DIRECT, 35d5010d7789b49d
-criteo.com, B-081657, DIRECT, 9fac4a4a87c2a44f
-rubiconproject.com, 17960, RESELLER, 0bfd66d529a55807
-openx.com, 538959099, RESELLER, 6a698e2ec38604c6
-krushmedia.com, AJxF6R572a9M6CaTvK, RESELLER
-video.unrulymedia.com, 2444764291, RESELLER
-pubmatic.com, 137711, RESELLER, 5d62403b186f2ace
-appnexus.com, 1019, RESELLER, f5ab79cb980f11d1
-smartadserver.com, 4926, RESELLER, 060d053dcf45cbf3
-pubmatic.com, 156212, RESELLER, 5d62403b186f2ace
-contextweb.com, 558511, RESELLER, 89ff185a4c4e857c
-intenze.co , 200186 , RESELLER
-leanback.digital, 567912, RESELLER, b1d30350acaf0176
-smoot.ai, 100116, RESELLER
-smartyads.com, 300166, RESELLER, fd2bde0ff2e62c5d
-zetaglobal.net, 848, RESELLER
-sharethrough.com, UvcAx8IL, RESELLER, d53b998a7bd4ecd2
-sonobi.com, 296bf9795d, RESELLER, d1a215d9eb5aee9e
-rubiconproject.com, 13380, RESELLER, 0bfd66d529a55807
-rubiconproject.com, 15268, DIRECT, 0bfd66d529a55807
-pubnative.net, 1008060, DIRECT, d641df8625486a7b
-apester.com, 49071, DIRECT
-themediagrid.com, 9FRCA5, DIRECT, 35d5010d7789b49d
-tcl.com,Pub-968324,DIRECT
-openx.com, 558414027, DIRECT, 6a698e2ec38604c6
-openx.com, 560680793, DIRECT, 6a698e2ec38604c6
-indexexchange.com, 207932, DIRECT, 50b1c356f2c5c8fc
-indexexchange.com, 196430, DIRECT, 50b1c356f2c5c8fc
-tremorhub.com,l58g7-k4xf6,DIRECT,1a4e959a1b50034a
-originmedia.tv, 84739294, DIRECT, 117241431
-betweendigital.com, 44972, DIRECT
-supply.colossusssp.com, 821, DIRECT, 6c5b49d96ec1b458
-conversantmedia.com, 100880, RESELLER, 03113cd04947736d
-yahoo.com, 55771, RESELLER, e1a5b5b6e3255540
-smartyads.com,300045, RESELLER, fd2bde0ff2e62c5d
-152media.info,152M698,RESELLER
-admanmedia.com, 2050, RESELLER
-screenil.com, 554156, DIRECT
-cas.ai, b2659234, DIRECT
-algorix.co, 604553, DIRECT, 5b394c12fea27a1d
-admixer.net, 142f7ae2-b259-439a-801d-0b1146b8518d, DIRECT
-bigo.sg,ztdvzxyoz8,DIRECT
+bigo.sg,t77tv5sz5z,DIRECT
 adingenious.com, 70392, RESELLER
 start.io, 115550145, RESELLER
 rubiconproject.com, 27026, RESELLER, 0bfd66d529a55807

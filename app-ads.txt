@@ -7,7 +7,8 @@ google.com, pub-3398025784818876, DIRECT, f08c47fec0942fa0
 
 google.com, pub-3398025784818876, DIRECT, f08c47fec0942fa0
 google.com, pub-3398025784818876, DIRECT, f08c47fec0942fa0
-bigo.sg,t77tv5sz5z,DIRECT
+
+bigo.sg,ztdvzxyoz8,DIRECT
 adingenious.com, 70392, RESELLER
 start.io, 115550145, RESELLER
 rubiconproject.com, 27026, RESELLER, 0bfd66d529a55807

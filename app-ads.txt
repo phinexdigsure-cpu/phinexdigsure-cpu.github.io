@@ -8,6 +8,11 @@ google.com, pub-3398025784818876, DIRECT, f08c47fec0942fa0
 google.com, pub-3398025784818876, DIRECT, f08c47fec0942fa0
 google.com, pub-3398025784818876, DIRECT, f08c47fec0942fa0
 
+sharethrough.com, 6058, RESELLER, 060d053dcf45cbf3
+multibrain.tech,20888,RESELLER
+anzu.io,6b0c1f154ccbca1ee9632167,RESELLER
+truvid.com, 2831, RESELLER
+
 bigo.sg,t77tv5sz5z,DIRECT
 adingenious.com, 70392, RESELLER
 start.io, 115550145, RESELLER
